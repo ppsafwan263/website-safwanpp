@@ -19,7 +19,7 @@
     },
     {
       "source": "/blog/blog.html",
-      "destination": "/blogs/",
+      "destination": "/blogs16/",
       "statusCode": 301
     },
     {
@@ -135,6 +135,16 @@
     {
       "source": "/blog%2015/blog15.html",
       "destination": "/build-personal-brand-2026/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blogs16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blogs16/",
       "statusCode": 301
     },
     {
