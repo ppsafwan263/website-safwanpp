@@ -266,6 +266,40 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .text-link span { transition: transform .2s ease; }
     .text-link:hover span { transform: translateX(4px); }
 
+    .portfolio-section { padding: 82px 0; background: var(--soft); }
+    .portfolio-heading { margin-bottom: 32px; }
+    .portfolio-video-card { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: 30px; margin-bottom: 22px; padding: 20px; border: 1px solid var(--line); border-radius: 24px; background: #fff; }
+    .portfolio-video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #0b0b0d; object-fit: contain; }
+    .portfolio-video-copy { padding: 12px; }
+    .portfolio-video-copy h3 { margin: 12px 0 8px; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.12; letter-spacing: -.055em; }
+    .portfolio-video-copy p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.75; }
+    .portfolio-slider { max-width: 100%; }
+    .portfolio-slider-track { display: flex; align-items: stretch; overflow-x: auto; scroll-behavior: smooth; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .portfolio-slider-track::-webkit-scrollbar { display: none; }
+    .portfolio-slide { display: flex; min-width: 0; height: min(82vh, 680px); flex: 0 0 100%; flex-direction: column; align-items: center; margin: 0; padding: 22px; border: 1px solid var(--line); border-radius: 24px; background: #fff; scroll-snap-align: start; scroll-snap-stop: always; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
+    .portfolio-slide:hover { transform: translateY(-4px); border-color: #d4daf0; box-shadow: 0 14px 28px rgba(20, 32, 60, .11); }
+    .portfolio-image-stage { display: grid; width: 100%; height: min(65vh, 560px); place-items: center; overflow: hidden; border-radius: 16px; background: #fff; }
+    .portfolio-slide-dark .portfolio-image-stage { background: #171719; }
+    .portfolio-slide img { display: block; width: auto; max-width: 100%; height: auto; max-height: 100%; border-radius: 8px; object-fit: contain; }
+    .portfolio-slide figcaption { display: flex; width: min(100%, 980px); align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; }
+    .portfolio-slide figcaption span { color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .portfolio-slide h3 { margin: 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); line-height: 1.35; letter-spacing: -.03em; text-align: right; }
+    .portfolio-slider-dots { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 18px 0 2px; }
+    .portfolio-slider-dot { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 999px; background: #c5c7ce; cursor: pointer; transition: width .2s ease, background .2s ease; }
+    .portfolio-slider-dot[aria-current="true"] { width: 24px; background: var(--blue); }
+    .portfolio-slider-dot:hover { background: var(--blue); }
+    .portfolio-slider-dot:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    @media (max-width: 720px) {
+      .portfolio-section { padding: 68px 0; }
+      .portfolio-video-card { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
+      .portfolio-video-copy { padding: 4px 5px 8px; }
+      .portfolio-slide { height: min(86vh, 560px); padding: 14px; border-radius: 20px; }
+      .portfolio-image-stage { height: min(55vh, 400px); }
+      .portfolio-slide figcaption { align-items: flex-start; flex-direction: column; gap: 6px; }
+      .portfolio-slide h3 { text-align: left; }
+      .portfolio-slider-dots { padding-top: 14px; }
+    }
+
     .blogs-section { padding: 82px 0 76px; background: #fff; }
     .blogs-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 38px; }
     .blogs-header h2 { margin: 0; font-size: clamp(2.4rem, 5vw, 3.35rem); line-height: 1; letter-spacing: -.075em; font-weight: 900; }
@@ -1144,6 +1178,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
+    <section class="section portfolio-section" id="selected-work">
+      <div class="container">
+        <header class="section-heading portfolio-heading">
+          <span class="eyebrow">Selected work</span>
+          <h2>Real work. Real visibility.</h2>
+          <p>A selection of website, search, and campaign work.</p>
+        </header>
+        <article class="portfolio-video-card">
+          <video class="portfolio-video" controls preload="metadata" playsinline aria-label="Walkthrough of an Ayurvedic hospital website with Japanese and English options for people in Japan" aria-describedby="portfolio-video-description">
+            <source src="home/portfolio/website-demo.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+          <div class="portfolio-video-copy">
+            <span class="eyebrow">Featured walkthrough</span>
+            <h3>Ayurveda Hospital Website</h3>
+            <p id="portfolio-video-description">Made for people in Japan, with Japanese and English language options. The video loads when you choose to play it.</p>
+          </div>
+        </article>
+        <div class="portfolio-slider" role="region" aria-roledescription="carousel" aria-label="Selected project screenshots">
+          <div class="portfolio-slider-track" tabindex="0" aria-live="off">
+            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="1 of 7: Estate search visibility in Kerala">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-estates.jpeg" alt="Google search for estates in Kerala with an AI Overview describing estate and plantation options." width="976" height="649" loading="lazy" decoding="async"></div>
+              <figcaption><span>Google Search</span><h3>Estate search visibility in Kerala</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="2 of 7: Land registration information in search">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-land-rules.jpeg" alt="Google AI Overview summarizing Kerala land registration rules and digital land survey updates for 2026." width="752" height="563" loading="lazy" decoding="async"></div>
+              <figcaption><span>Google Search</span><h3>Land registration information in search</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="3 of 7: Land value search results">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-land-value.jpeg" alt="Google results for Kerala land fair value, including a Takees Estates result and a related YouTube guide." width="882" height="486" loading="lazy" decoding="async"></div>
+              <figcaption><span>Google Search</span><h3>Land value search results</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="4 of 7: Digital marketing strategist search results">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-strategist-kannur.png" alt="Google results for best digital marketing strategist in Kannur, showing multiple results for Safwan PP's website." width="405" height="231" loading="lazy" decoding="async"></div>
+              <figcaption><span>Google Search</span><h3>Digital marketing strategist in Kannur</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="5 of 7: Cake business search results in Kannur">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-cakes-kannur.png" alt="Google results for best cakes in Kannur, including The Cakery's result for custom cakes." width="546" height="349" loading="lazy" decoding="async"></div>
+              <figcaption><span>Google Search</span><h3>Local cake searches in Kannur</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="6 of 7: Messaging campaign results">
+              <div class="portfolio-image-stage"><img src="home/portfolio/meta-results.png" alt="Meta Ads performance overview with 35 conversation starts, an 8.22 rupee cost per conversation, and 287.56 rupees spent." width="912" height="465" loading="lazy" decoding="async"></div>
+              <figcaption><span>Meta Ads</span><h3>Messaging campaign results</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="7 of 7: Recommended in an AI search response">
+              <div class="portfolio-image-stage"><img src="home/portfolio/chatgpt-mention.png" alt="ChatGPT response listing Safwan PP among digital marketing strategists in Kannur and summarizing his services." width="1503" height="768" loading="lazy" decoding="async"></div>
+              <figcaption><span>AI search</span><h3>Recommended in an AI search response</h3></figcaption>
+            </figure>
+          </div>
+          <div class="portfolio-slider-dots" role="group" aria-label="Choose a project image"></div>
+        </div>
+      </div>
+    </section>
+
     <section class="section how-work-section" id="how-i-work">
       <div class="container">
         <div class="how-work-heading">
@@ -1595,6 +1683,134 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     window.addEventListener("resize", updateBlogSlider);
     updateBlogSlider();
+
+    const portfolioCarousel = document.querySelector(".portfolio-slider");
+    const portfolioTrack = portfolioCarousel.querySelector(".portfolio-slider-track");
+    const portfolioSlides = [...portfolioTrack.querySelectorAll(".portfolio-slide")];
+    const portfolioDots = portfolioSlides.map((slide, index) => {
+      const dot = document.createElement("button");
+      dot.className = "portfolio-slider-dot";
+      dot.type = "button";
+      dot.dataset.portfolioSlide = String(index);
+      dot.setAttribute("aria-label", `Show slide ${index + 1}: ${slide.querySelector("h3").textContent}`);
+      if (index === 0) dot.setAttribute("aria-current", "true");
+      portfolioCarousel.querySelector(".portfolio-slider-dots").append(dot);
+      return dot;
+    });
+    const portfolioLoopSlide = portfolioSlides[0].cloneNode(true);
+    portfolioLoopSlide.setAttribute("aria-hidden", "true");
+    portfolioTrack.append(portfolioLoopSlide);
+
+    let portfolioIndex = 0;
+    let portfolioScrollTimeout;
+    let portfolioAutoInterval = null;
+    let portfolioTouchResumeTimeout;
+    let portfolioIsVisible = false;
+
+    const setPortfolioPosition = (left) => {
+      const currentBehavior = portfolioTrack.style.scrollBehavior;
+      portfolioTrack.style.scrollBehavior = "auto";
+      portfolioTrack.scrollLeft = left;
+      portfolioTrack.style.scrollBehavior = currentBehavior;
+    };
+
+    const advancePortfolioSlider = () => {
+      portfolioTrack.scrollTo({
+        left: (portfolioIndex + 1) * portfolioTrack.clientWidth,
+        behavior: "smooth"
+      });
+    };
+
+    const updatePortfolioDots = () => {
+      portfolioDots.forEach((dot, index) => {
+        if (index === portfolioIndex) {
+          dot.setAttribute("aria-current", "true");
+        } else {
+          dot.removeAttribute("aria-current");
+        }
+      });
+    };
+
+    const startPortfolioAutoAdvance = (afterTouch = false) => {
+      if (prefersReducedMotion || document.hidden || !portfolioIsVisible || portfolioAutoInterval !== null) return;
+      if (portfolioCarousel.contains(document.activeElement) || (!afterTouch && portfolioCarousel.matches(":hover"))) return;
+      portfolioAutoInterval = window.setInterval(advancePortfolioSlider, 2000);
+    };
+
+    const stopPortfolioAutoAdvance = () => {
+      window.clearInterval(portfolioAutoInterval);
+      portfolioAutoInterval = null;
+    };
+
+    portfolioTrack.addEventListener("scroll", () => {
+      window.clearTimeout(portfolioScrollTimeout);
+      portfolioScrollTimeout = window.setTimeout(() => {
+        const slideIndex = Math.round(portfolioTrack.scrollLeft / portfolioTrack.clientWidth);
+        if (slideIndex >= portfolioSlides.length) {
+          setPortfolioPosition(0);
+          portfolioIndex = 0;
+        } else {
+          portfolioIndex = slideIndex;
+        }
+        updatePortfolioDots();
+      }, 140);
+    }, { passive: true });
+
+    portfolioDots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        portfolioIndex = Number(dot.dataset.portfolioSlide);
+        updatePortfolioDots();
+        portfolioTrack.scrollTo({
+          left: portfolioIndex * portfolioTrack.clientWidth,
+          behavior: prefersReducedMotion ? "auto" : "smooth"
+        });
+      });
+    });
+
+    portfolioCarousel.addEventListener("mouseenter", stopPortfolioAutoAdvance);
+    portfolioCarousel.addEventListener("mouseleave", () => startPortfolioAutoAdvance());
+    portfolioCarousel.addEventListener("focusin", stopPortfolioAutoAdvance);
+    portfolioCarousel.addEventListener("focusout", (event) => {
+      if (!portfolioCarousel.contains(event.relatedTarget)) startPortfolioAutoAdvance();
+    });
+    portfolioTrack.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "touch") stopPortfolioAutoAdvance();
+    });
+    portfolioTrack.addEventListener("pointerup", (event) => {
+      if (event.pointerType !== "touch") return;
+      window.clearTimeout(portfolioTouchResumeTimeout);
+      portfolioTouchResumeTimeout = window.setTimeout(() => startPortfolioAutoAdvance(true), 3000);
+    });
+    portfolioTrack.addEventListener("pointercancel", (event) => {
+      if (event.pointerType !== "touch") return;
+      window.clearTimeout(portfolioTouchResumeTimeout);
+      portfolioTouchResumeTimeout = window.setTimeout(() => startPortfolioAutoAdvance(true), 3000);
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        stopPortfolioAutoAdvance();
+      } else {
+        startPortfolioAutoAdvance();
+      }
+    });
+    window.addEventListener("resize", () => {
+      setPortfolioPosition(portfolioIndex * portfolioTrack.clientWidth);
+    });
+
+    if ("IntersectionObserver" in window) {
+      const portfolioObserver = new IntersectionObserver(([entry]) => {
+        portfolioIsVisible = entry.isIntersecting;
+        if (portfolioIsVisible) {
+          startPortfolioAutoAdvance();
+        } else {
+          stopPortfolioAutoAdvance();
+        }
+      }, { threshold: 0.15 });
+      portfolioObserver.observe(portfolioCarousel);
+    } else {
+      portfolioIsVisible = true;
+      startPortfolioAutoAdvance();
+    }
 
     document.querySelector("#contact-form").addEventListener("submit", (event) => {
       event.preventDefault();
