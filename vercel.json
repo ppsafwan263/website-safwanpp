@@ -3,6 +3,21 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/blogs16",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs16/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs16/index.html",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301
