@@ -3,6 +3,11 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/blog%2018/blog18.html",
+      "destination": "/instagram-ads-cost-kerala/",
+      "statusCode": 301
+    },
+    {
       "source": "/blogs16",
       "destination": "/blogs/",
       "statusCode": 301
@@ -166,6 +171,12 @@
       "source": "/about/about.html",
       "destination": "/about-me/",
       "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/instagram-ads-cost-kerala/",
+      "destination": "/blog%2018/blog18.html"
     }
   ]
 }
