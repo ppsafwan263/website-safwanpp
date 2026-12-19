@@ -310,6 +310,10 @@ body {
   padding-top: 88px;
 }
 
+body:has(.article-hero) {
+  padding-top: 0;
+}
+
 .site-header .nav {
   position: relative;
   display: flex;
