@@ -276,12 +276,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .portfolio-slider { max-width: 100%; }
     .portfolio-slider-track { display: flex; align-items: stretch; overflow-x: auto; scroll-behavior: smooth; scroll-snap-type: x mandatory; scrollbar-width: none; }
     .portfolio-slider-track::-webkit-scrollbar { display: none; }
-    .portfolio-slide { display: flex; min-width: 0; height: min(82vh, 680px); flex: 0 0 100%; flex-direction: column; align-items: center; margin: 0; padding: 22px; border: 1px solid var(--line); border-radius: 24px; background: #fff; scroll-snap-align: start; scroll-snap-stop: always; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
+    .portfolio-slide { display: flex; min-width: 0; height: auto; flex: 0 0 100%; flex-direction: column; align-items: center; margin: 0; padding: 0 12px 6px; border: 1px solid var(--line); border-radius: 24px; background: #fff; scroll-snap-align: start; scroll-snap-stop: always; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
     .portfolio-slide:hover { transform: translateY(-4px); border-color: #d4daf0; box-shadow: 0 14px 28px rgba(20, 32, 60, .11); }
     .portfolio-image-stage { display: grid; width: 100%; height: min(65vh, 560px); place-items: center; overflow: hidden; border-radius: 16px; background: #fff; }
     .portfolio-slide-dark .portfolio-image-stage { background: #171719; }
-    .portfolio-slide img { display: block; width: auto; max-width: 100%; height: auto; max-height: 100%; border-radius: 8px; object-fit: contain; }
-    .portfolio-slide figcaption { display: flex; width: min(100%, 980px); align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; }
+    .portfolio-slide img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(65vh, 560px); border-radius: 8px; object-fit: contain; }
+    .portfolio-slide figcaption { display: flex; width: min(100%, 980px); align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; }
     .portfolio-slide figcaption span { color: var(--blue); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
     .portfolio-slide h3 { margin: 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); line-height: 1.35; letter-spacing: -.03em; text-align: right; }
     .portfolio-slider-dots { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 18px 0 2px; }
@@ -293,8 +293,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .portfolio-section { padding: 68px 0; }
       .portfolio-video-card { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
       .portfolio-video-copy { padding: 4px 5px 8px; }
-      .portfolio-slide { height: min(86vh, 560px); padding: 14px; border-radius: 20px; }
+      .portfolio-slide { height: auto; padding: 0 10px 6px; border-radius: 20px; }
       .portfolio-image-stage { height: min(55vh, 400px); }
+      .portfolio-slide img { max-height: min(55vh, 400px); }
       .portfolio-slide figcaption { align-items: flex-start; flex-direction: column; gap: 6px; }
       .portfolio-slide h3 { text-align: left; }
       .portfolio-slider-dots { padding-top: 14px; }
@@ -1198,33 +1199,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <div class="portfolio-slider" role="region" aria-roledescription="carousel" aria-label="Selected project screenshots">
           <div class="portfolio-slider-track" tabindex="0" aria-live="off">
-            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="1 of 7: Estate search visibility in Kerala">
+            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="1 of 8: Estate search visibility in Kerala">
               <div class="portfolio-image-stage"><img src="home/portfolio/google-estates.jpeg" alt="Google search for estates in Kerala with an AI Overview describing estate and plantation options." width="976" height="649" loading="lazy" decoding="async"></div>
               <figcaption><span>Google Search</span><h3>Estate search visibility in Kerala</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="2 of 7: Land registration information in search">
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="2 of 8: Land registration information in search">
               <div class="portfolio-image-stage"><img src="home/portfolio/google-land-rules.jpeg" alt="Google AI Overview summarizing Kerala land registration rules and digital land survey updates for 2026." width="752" height="563" loading="lazy" decoding="async"></div>
               <figcaption><span>Google Search</span><h3>Land registration information in search</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="3 of 7: Land value search results">
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="3 of 8: Land value search results">
               <div class="portfolio-image-stage"><img src="home/portfolio/google-land-value.jpeg" alt="Google results for Kerala land fair value, including a Takees Estates result and a related YouTube guide." width="882" height="486" loading="lazy" decoding="async"></div>
               <figcaption><span>Google Search</span><h3>Land value search results</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="4 of 7: Digital marketing strategist search results">
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="4 of 8: Digital marketing strategist search results">
               <div class="portfolio-image-stage"><img src="home/portfolio/google-strategist-kannur.png" alt="Google results for best digital marketing strategist in Kannur, showing multiple results for Safwan PP's website." width="405" height="231" loading="lazy" decoding="async"></div>
               <figcaption><span>Google Search</span><h3>Digital marketing strategist in Kannur</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="5 of 7: Cake business search results in Kannur">
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="5 of 8: Cake business search results in Kannur">
               <div class="portfolio-image-stage"><img src="home/portfolio/google-cakes-kannur.png" alt="Google results for best cakes in Kannur, including The Cakery's result for custom cakes." width="546" height="349" loading="lazy" decoding="async"></div>
               <figcaption><span>Google Search</span><h3>Local cake searches in Kannur</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="6 of 7: Messaging campaign results">
+            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="6 of 8: Messaging campaign results">
               <div class="portfolio-image-stage"><img src="home/portfolio/meta-results.png" alt="Meta Ads performance overview with 35 conversation starts, an 8.22 rupee cost per conversation, and 287.56 rupees spent." width="912" height="465" loading="lazy" decoding="async"></div>
               <figcaption><span>Meta Ads</span><h3>Messaging campaign results</h3></figcaption>
             </figure>
-            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="7 of 7: Recommended in an AI search response">
+            <figure class="portfolio-slide portfolio-slide-dark" role="group" aria-roledescription="slide" aria-label="7 of 8: Recommended in an AI search response">
               <div class="portfolio-image-stage"><img src="home/portfolio/chatgpt-mention.png" alt="ChatGPT response listing Safwan PP among digital marketing strategists in Kannur and summarizing his services." width="1503" height="768" loading="lazy" decoding="async"></div>
               <figcaption><span>AI search</span><h3>Recommended in an AI search response</h3></figcaption>
+            </figure>
+            <figure class="portfolio-slide" role="group" aria-roledescription="slide" aria-label="8 of 8: Three months of SEO results for Takees Estates">
+              <div class="portfolio-image-stage"><img src="home/portfolio/google-search-console-3-months-4k.jpg" alt="Google Search Console showing 1.22K clicks, 112K impressions, 1.1% average CTR and 7.1 average position over three months for Takees Estates." width="2880" height="3836" loading="lazy" decoding="async"></div>
+              <figcaption><span>SEO Results - 3 Months</span><h3>Takees Estates: 1.22K clicks and 112K impressions</h3></figcaption>
             </figure>
           </div>
           <div class="portfolio-slider-dots" role="group" aria-label="Choose a project image"></div>
